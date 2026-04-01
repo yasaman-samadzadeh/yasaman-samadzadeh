@@ -18,6 +18,7 @@ MSc in Artificial Intelligence from the University of Bologna, with a BSc in Com
 - **[hgr-causal-discovery](https://github.com/yasaman-samadzadeh/hgr-causal-discovery)** — Enhancing causal discovery in nonlinear settings using kernel-HGR transformations with LiNGAM
 - **[individual-fairness](https://github.com/yasaman-samadzadeh/individual-fairness)** — Multi-objective hyperparameter optimization for individual fairness using counterfactual consistency
 - **[Multiple-Couriers-Planning-Problem](https://github.com/yasaman-samadzadeh/Multiple-Couriers-Planning-Problem)** — Solving min-max vehicle routing using CP, SAT, SMT, and MIP
+- **[mathematics-foundations-of-ml](https://github.com/yasaman-samadzadeh/mathematics-foundations-of-ml)** — Numerical linear algebra, SVD/PCA, gradient descent, and MLE/MAP estimation
 
 ### Computer Vision and Deep Learning
 - **[cv-object-detection-and-classification](https://github.com/yasaman-samadzadeh/cv-object-detection-and-classification)** — Object detection with SIFT & homography; image classification with custom CNNs and ResNet-18 fine-tuning
@@ -25,7 +26,7 @@ MSc in Artificial Intelligence from the University of Bologna, with a BSc in Com
 
 ### Data Science and Network Analysis
 - **[Navigating-the-Networks...](https://github.com/yasaman-samadzadeh/Navigating-the-Networks-A-Study-of-Public-Transportation-in-Madrid-and-Brussels)** — Comparative analysis of public transportation networks using network science and GTFS data
-- **[mathematics-foundations-of-ml](https://github.com/yasaman-samadzadeh/mathematics-foundations-of-ml)** — Numerical linear algebra, SVD/PCA, gradient descent, and MLE/MAP estimation
+
 
 ## Tech Stack
 
